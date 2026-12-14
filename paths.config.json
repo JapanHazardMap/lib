@@ -1,0 +1,21 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": true,
+    "excludeViewerData": true,
+    "excludeGitManagement": false
+  },
+  "history": [],
+  "history_limit": 10,
+  "over1GB": false,
+  "splitTier": "national",
+  "pagedDatasets": {},
+  "region_blocks": {},
+  "paths": {},
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\lib\\paths.config.json"
+  }
+}
